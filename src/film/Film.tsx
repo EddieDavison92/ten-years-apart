@@ -265,7 +265,7 @@ function Player({ data, W, H }: { data: FilmData; W: number; H: number }) {
     ) : null
 
   const caption = (
-    <div ref={capRef} tabIndex={-1} className="outline-none">
+    <div ref={capRef} tabIndex={-1} className="outline-hidden">
       {/* Title and text crossfade separately, so a title that doesn't change doesn't move. */}
       <Crossfade id={`${scene.id}:${copy.title}`} scene={scene.id}>
         <CaptionHead scene={scene} copy={copy} compact={compact} />
@@ -406,7 +406,7 @@ function Player({ data, W, H }: { data: FilmData; W: number; H: number }) {
       ) : (
         <div
           data-scroll
-          className="no-scrollbar absolute inset-x-0 z-20 overflow-y-auto border-t border-ink/[0.07] bg-paper/95 backdrop-blur-sm transition-[height] duration-700 ease-[cubic-bezier(0.65,0,0.25,1)]"
+          className="no-scrollbar absolute inset-x-0 z-20 overflow-y-auto border-t border-ink/[0.07] bg-paper/95 backdrop-blur-xs transition-[height] duration-700 ease-[cubic-bezier(0.65,0,0.25,1)]"
           style={{ bottom: lay.rail, height: lay.capH, paddingLeft: lay.side + 4, paddingRight: lay.side + 4 }}
         >
           <div className="pb-5 pt-4">{caption}</div>
@@ -431,7 +431,7 @@ function Player({ data, W, H }: { data: FilmData; W: number; H: number }) {
 
       <dialog
         ref={methods}
-        className="w-[min(40rem,calc(100%-2rem))] rounded-3xl border border-ink/10 bg-paper p-0 text-ink shadow-[0_40px_80px_-40px_rgba(17,19,21,0.6)] backdrop:bg-ink/30 backdrop:backdrop-blur-sm"
+        className="m-auto w-[min(40rem,calc(100%-2rem))] rounded-3xl border border-ink/10 bg-paper p-0 text-ink shadow-[0_40px_80px_-40px_rgba(17,19,21,0.6)] backdrop:bg-ink/30 backdrop:backdrop-blur-xs"
         onClick={(e) => e.target === e.currentTarget && methods.current?.close()}
       >
         <div className="max-h-[80dvh] overflow-y-auto p-7 sm:p-9">
@@ -765,7 +765,7 @@ function Rail({
   return (
     <nav
       aria-label="Scenes"
-      className="absolute inset-x-0 bottom-0 z-30 flex items-center gap-4 border-t border-ink/[0.07] bg-paper/90 backdrop-blur-sm"
+      className="absolute inset-x-0 bottom-0 z-30 flex items-center gap-4 border-t border-ink/[0.07] bg-paper/90 backdrop-blur-xs"
       style={{ height: lay.rail, paddingLeft: lay.side, paddingRight: lay.side }}
     >
       <RoundButton label={playing ? "Pause" : "Play automatically"} onClick={onPlay}>
@@ -789,7 +789,7 @@ function Rail({
                 type="button"
                 onClick={() => onGo(g.scenes[0].i)}
                 title={g.name}
-                className={cn("kicker block max-w-full truncate whitespace-nowrap text-left transition-colors", g.ci === chapter ? "!text-ink" : "!text-ink-3 hover:!text-ink")}
+                className={cn("kicker block max-w-full truncate whitespace-nowrap text-left transition-colors", g.ci === chapter ? "text-ink!" : "text-ink-3! hover:text-ink!")}
               >
                 <span className={names || g.ci === chapter ? "mr-1.5" : ""}>{ROMAN[g.ci]}</span>
                 {names || g.ci === chapter ? g.name : null}
@@ -800,7 +800,7 @@ function Rail({
         </ol>
       ) : phone ? (
         <div className="min-w-0 flex-1" aria-hidden>
-          <p className="kicker truncate !text-ink">
+          <p className="kicker truncate text-ink!">
             <span className="mr-1.5">{ROMAN[chapter]}</span>
             {CHAPTERS[chapter]}
           </p>
@@ -882,7 +882,7 @@ function Tooltip({
   const top = phone ? (hover.y > H / 2 ? hover.y - gap - 150 : hover.y + gap) : clamp(hover.y - 50, 8, H - 170)
   return (
     <div
-      className="pointer-events-none absolute z-40 w-[220px] rounded-2xl border border-ink/10 bg-white/95 px-4 py-3 shadow-[0_18px_40px_-20px_rgba(17,19,21,0.5)] backdrop-blur [animation:film-menu_140ms_ease-out]"
+      className="pointer-events-none absolute z-40 w-[220px] rounded-2xl border border-ink/10 bg-white/95 px-4 py-3 shadow-[0_18px_40px_-20px_rgba(17,19,21,0.5)] backdrop-blur-sm [animation:film-menu_140ms_ease-out]"
       style={{ left, top }}
     >
       <p className="text-[14px] font-semibold leading-tight text-ink">{area.name}</p>
@@ -932,7 +932,7 @@ function CountryTip({ k, hover, data, sex, W, H }: { k: number; hover: Hover; da
   const top = clamp(hover.y - 50, 8, H - 170)
   return (
     <div
-      className="pointer-events-none absolute z-40 w-[220px] rounded-2xl border border-ink/10 bg-white/95 px-4 py-3 shadow-[0_18px_40px_-20px_rgba(17,19,21,0.5)] backdrop-blur [animation:film-menu_140ms_ease-out]"
+      className="pointer-events-none absolute z-40 w-[220px] rounded-2xl border border-ink/10 bg-white/95 px-4 py-3 shadow-[0_18px_40px_-20px_rgba(17,19,21,0.5)] backdrop-blur-sm [animation:film-menu_140ms_ease-out]"
       style={{ left, top }}
     >
       <p className="text-[14px] font-semibold leading-tight text-ink">{c.name}</p>

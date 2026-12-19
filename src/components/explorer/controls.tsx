@@ -42,7 +42,7 @@ export function Segmented<T extends string>({
             onClick={() => onChange(option.value)}
             className={cn(
               "flex flex-1 items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-3 text-sm transition-colors",
-              active ? "bg-white font-medium text-ink shadow-sm ring-1 ring-ink/5" : "text-ink-3 hover:text-ink-2"
+              active ? "bg-white font-medium text-ink shadow-xs ring-1 ring-ink/5" : "text-ink-3 hover:text-ink-2"
             )}
           >
             {option.dot ? <span className="h-2 w-2 rounded-full" style={{ background: option.dot }} /> : null}
@@ -183,7 +183,7 @@ export function Select<T extends string>({
             }
           }}
           style={{ left: place.left, width: Math.max(place.width, 220), top: place.top, bottom: place.bottom }}
-          className="fixed z-[70] max-h-[440px] animate-[menu_140ms_ease-out] overflow-auto rounded-2xl border border-line bg-white p-1 shadow-[0_24px_48px_-20px_rgba(17,19,21,0.35)] outline-none"
+          className="fixed z-[70] max-h-[440px] animate-[menu_140ms_ease-out] overflow-auto rounded-2xl border border-line bg-white p-1 shadow-[0_24px_48px_-20px_rgba(17,19,21,0.35)] outline-hidden"
         >
           {options.map((o, i) => {
             const isSelected = i === selected

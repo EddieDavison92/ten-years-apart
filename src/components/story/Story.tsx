@@ -545,7 +545,7 @@ function Step({ title, children }: { title: string; children: React.ReactNode })
 
 function BigStat({ value, label }: { value: string; label: string }) {
   return (
-    <div className="!mt-7 border-t-2 border-ink pt-3">
+    <div className="mt-7! border-t-2 border-ink pt-3">
       <p className="display text-7xl text-ink">{value}</p>
       <p className="mono mt-1 text-[11px] text-ink-3">{label}</p>
     </div>

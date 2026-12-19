@@ -194,7 +194,7 @@ export function PairLines({
           <ol className="mono mt-1 space-y-px text-[10.5px]">
             {lines.map((l) => (
               <li key={l.label} className="flex items-center gap-1.5 text-ink-2">
-                <span className="h-1.5 w-2.5 rounded-sm" style={{ background: l.colour }} />
+                <span className="h-1.5 w-2.5 rounded-xs" style={{ background: l.colour }} />
                 <span className="truncate">{l.label}</span>
                 <span className="ml-auto text-ink">{fmt(l.values[hover])}</span>
               </li>

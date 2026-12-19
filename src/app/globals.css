@@ -1,6 +1,43 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss" source("../");
+
+@theme {
+  --color-paper: #f4f4f0;
+  --color-paper-2: #ecebe6;
+  --color-paper-3: #e2e1db;
+  --color-ink: #111315;
+  --color-ink-2: #3f4349;
+  --color-ink-3: #62666d;
+  --color-ink-4: #9a9ea4;
+  --color-line: #d9d8d2;
+  --color-line-2: #e7e6e1;
+  --color-brand: #0b6e62;
+  --color-brand-dark: #08493f;
+  --color-brand-soft: #d8ebe5;
+  --color-male: #2f6db5;
+  --color-female: #c27812;
+  --color-loss: #a83a22;
+  --color-poor: #cbc3b2;
+  --color-brick: #b3452c;
+  --color-teal: #0b5a4c;
+  --color-teal-2: #2a8a76;
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1rem;
+  --animate-rise: rise 600ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade: fade 500ms ease-out;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes fade {
+    from { opacity: 0; }
+  }
+}
+
+@theme static {
+  --font-sans: var(--font-instrument-sans), system-ui, sans-serif;
+  --font-display: var(--font-spectral), Georgia, serif;
+}
 
 @layer base {
   html {
@@ -15,6 +52,10 @@
   }
   * {
     @apply border-line;
+  }
+  button:enabled,
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
   }
   ::selection {
     background: #cfe3dc;
@@ -37,7 +78,7 @@
   }
   /* Condensed heavy headline and figure face. */
   .display {
-    font-family: var(--font-display), Georgia, serif;
+    font-family: var(--font-display);
     font-weight: 300;
     letter-spacing: -0.02em;
     font-variant-numeric: lining-nums tabular-nums;
@@ -56,7 +97,7 @@
 
 /* Chart text: one size and colour everywhere. */
 .chart text {
-  font-family: var(--font-sans), system-ui, sans-serif;
+  font-family: var(--font-sans);
   font-variant-numeric: tabular-nums lining-nums;
 }
 

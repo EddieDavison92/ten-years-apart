@@ -169,7 +169,7 @@ export function ExplorerApp() {
         {notice ? (
           <div
             role="status"
-            className="absolute bottom-4 left-4 z-20 flex max-w-[calc(100%-2rem)] animate-rise items-center gap-2.5 rounded-full border border-line bg-paper/95 py-1.5 pl-3 pr-1.5 text-[13px] text-ink-2 shadow-[0_10px_30px_-18px_rgba(17,19,21,0.45)] backdrop-blur lg:bottom-auto lg:left-[352px] lg:top-4 lg:max-w-[calc(100%-352px-424px)]"
+            className="absolute bottom-4 left-4 z-20 flex max-w-[calc(100%-2rem)] animate-rise items-center gap-2.5 rounded-full border border-line bg-paper/95 py-1.5 pl-3 pr-1.5 text-[13px] text-ink-2 shadow-[0_10px_30px_-18px_rgba(17,19,21,0.45)] backdrop-blur-sm lg:bottom-auto lg:left-[352px] lg:top-4 lg:max-w-[calc(100%-352px-424px)]"
           >
             <span aria-hidden className="h-1.5 w-1.5 shrink-0 rounded-full bg-ink-3" />
             <span className="min-w-0 truncate" title={notice.body}>

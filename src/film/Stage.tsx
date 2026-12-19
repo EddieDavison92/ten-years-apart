@@ -83,8 +83,8 @@ export const Stage = forwardRef<StageHandle, Props>(function Stage(props, ref) {
       const css = getComputedStyle(document.documentElement)
       const sans = css.getPropertyValue("--font-sans").trim()
       const display = css.getPropertyValue("--font-display").trim()
-      if (sans) fonts.sans = `${sans}, system-ui, sans-serif`
-      if (display) fonts.display = `${display}, Georgia, serif`
+      if (sans) fonts.sans = sans
+      if (display) fonts.display = display
     }
     readFonts()
     let alive = true

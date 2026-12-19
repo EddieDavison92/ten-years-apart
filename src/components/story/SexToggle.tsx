@@ -26,7 +26,7 @@ export function SexToggle({
     >
       <span
         aria-hidden
-        className="absolute inset-y-0.5 left-0.5 w-[calc(50%-2px)] rounded-full bg-white shadow-sm ring-1 ring-ink/5 transition-transform duration-300 ease-out"
+        className="absolute inset-y-0.5 left-0.5 w-[calc(50%-2px)] rounded-full bg-white shadow-xs ring-1 ring-ink/5 transition-transform duration-300 ease-out"
         style={{ transform: value === "female" ? "translateX(100%)" : "none" }}
       />
       {(["male", "female"] as const).map((sex) => (

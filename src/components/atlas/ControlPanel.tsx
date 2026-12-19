@@ -51,7 +51,7 @@ export function ControlPanel({
                 aria-pressed={active}
                 className={cn(
                   "flex w-full items-center gap-3 rounded-xl px-3 py-2 text-left transition",
-                  active ? "bg-white shadow-sm ring-1 ring-ink/5" : "hover:bg-white/60"
+                  active ? "bg-white shadow-xs ring-1 ring-ink/5" : "hover:bg-white/60"
                 )}
               >
                 <span

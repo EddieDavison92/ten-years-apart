@@ -39,7 +39,7 @@ Develop both the film and supporting pages in [EddieDavison92/ten-years-apart](h
 
 One Vercel project, `ten-years-apart`, deploys this repository's `master` branch from the repository root. Feature branches receive preview deployments. The production domains remain `www.ten-years-apart.uk`, `ten-years-apart.uk` (redirects to `www`) and `life-expectancy-uk.vercel.app`.
 
-Vercel and CI use Node 24. `vercel.json` pins the Next.js framework, `npm ci` installation and `npm run build`. The build also copies the MapLibre worker for the atlas.
+Vercel and CI use Node 26. `vercel.json` pins the Next.js framework, `npm ci` installation and `npm run build`. The build also copies the MapLibre worker for the atlas.
 
 To link a fresh local checkout to the existing project:
 
@@ -52,7 +52,7 @@ Push a feature branch and check its Vercel preview before merging to `master`. D
 ## Develop
 
 ```bash
-node --version # 24.x
+node --version # 26.x
 npm install
 npm run dev
 npm run lint
