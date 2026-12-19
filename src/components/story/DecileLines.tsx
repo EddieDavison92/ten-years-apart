@@ -157,7 +157,7 @@ export function DecileLines({ data, sex, active = true }: { data: StoryData; sex
           <ol className="mono mt-1 space-y-px text-[10.5px]">
             {rows.map((values, d) => (
               <li key={d} className="flex items-center gap-1.5 text-ink-2">
-                <span className="h-1.5 w-2.5 rounded-sm" style={{ background: decileColour(d + 1) }} />
+                <span className="h-1.5 w-2.5 rounded-xs" style={{ background: decileColour(d + 1) }} />
                 <span>{d + 1}</span>
                 <span className="ml-auto text-ink">{formatYears(values[hover])}</span>
               </li>

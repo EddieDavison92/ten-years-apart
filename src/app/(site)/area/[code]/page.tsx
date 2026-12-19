@@ -125,11 +125,11 @@ export default async function AreaPage({ params }: { params: Promise<{ code: str
             })}
             <p className="flex gap-5 text-xs text-ink-3">
               <span className="flex items-center gap-1.5">
-                <span className="h-2.5 w-2.5 rounded-sm bg-[#1a7a6b]" />
+                <span className="h-2.5 w-2.5 rounded-xs bg-[#1a7a6b]" />
                 Good or very good health
               </span>
               <span className="flex items-center gap-1.5">
-                <span className="h-2.5 w-4 rounded-sm" style={{ background: POOR_FILL }} />
+                <span className="h-2.5 w-4 rounded-xs" style={{ background: POOR_FILL }} />
                 Not in good health
               </span>
             </p>
@@ -311,7 +311,7 @@ function LifeBar({ label, healthy, life, strong }: { label: string; healthy: num
     <div className="grid grid-cols-[7rem_minmax(0,1fr)] items-center gap-3 sm:grid-cols-[10rem_minmax(0,1fr)]">
       <span className={cn("truncate text-xs", strong ? "font-medium text-ink" : "text-ink-3")}>{label}</span>
       <div className="relative mr-10 h-6">
-        <div className={cn("absolute inset-y-0 left-0 flex overflow-hidden rounded-r", !strong && "opacity-45")} style={{ width: `${(life / SPAN) * 100}%` }}>
+        <div className={cn("absolute inset-y-0 left-0 flex overflow-hidden rounded-r-sm", !strong && "opacity-45")} style={{ width: `${(life / SPAN) * 100}%` }}>
           <span className="flex items-center justify-end bg-[#1a7a6b] pr-2 text-2xs font-medium tabular text-white" style={{ width: `${(healthy / life) * 100}%` }}>
             {formatYears(healthy)}
           </span>

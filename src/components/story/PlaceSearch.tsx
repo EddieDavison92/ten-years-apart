@@ -112,7 +112,7 @@ export function PlaceSearch({
             }
           }}
           className={cn(
-            "w-full rounded-full border border-line bg-white text-ink shadow-[0_1px_2px_rgba(17,19,21,0.04)] outline-none transition placeholder:text-ink-3 hover:border-ink/20 focus:border-brand focus:ring-4 focus:ring-brand/10",
+            "w-full rounded-full border border-line bg-white text-ink shadow-[0_1px_2px_rgba(17,19,21,0.04)] outline-hidden transition placeholder:text-ink-3 hover:border-ink/20 focus:border-brand focus:ring-4 focus:ring-brand/10",
             big ? "h-16 pl-14 pr-6 text-lg" : "h-10 pl-9 pr-4 text-base sm:text-sm"
           )}
         />

@@ -43,7 +43,7 @@ export function SexToggle({ value, onChange, compact }: { value: Sex; onChange: 
     <div
       role="radiogroup"
       aria-label="Show figures for"
-      className="relative flex rounded-full border border-ink/10 bg-white/70 p-[3px] backdrop-blur"
+      className="relative flex rounded-full border border-ink/10 bg-white/70 p-[3px] backdrop-blur-sm"
       onKeyDown={(e) => {
         if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"].includes(e.key)) return
         e.preventDefault()
@@ -123,7 +123,7 @@ export function PlaceSearch({
 
   if (chosen)
     return (
-      <div className="flex items-center gap-2 rounded-full border border-ink/15 bg-white/80 py-1 pl-2 pr-1 backdrop-blur">
+      <div className="flex items-center gap-2 rounded-full border border-ink/15 bg-white/80 py-1 pl-2 pr-1 backdrop-blur-sm">
         <span className="relative flex h-3.5 w-3.5 items-center justify-center" aria-hidden>
           <span className="absolute inset-0 rounded-full border-[1.5px] border-ink" />
           <span className="h-1.5 w-1.5 rounded-full bg-ink" />
@@ -150,7 +150,7 @@ export function PlaceSearch({
       <div
         className={cn(
           "flex items-center gap-2 rounded-full border pr-3 transition",
-          block ? "border-transparent bg-white py-1 pl-4" : "border-ink/10 bg-white/70 pl-3 backdrop-blur focus-within:border-ink/30 focus-within:bg-white"
+          block ? "border-transparent bg-white py-1 pl-4" : "border-ink/10 bg-white/70 pl-3 backdrop-blur-sm focus-within:border-ink/30 focus-within:bg-white"
         )}
       >
         <svg viewBox="0 0 16 16" className="h-3.5 w-3.5 shrink-0 text-ink-3" aria-hidden>
@@ -187,7 +187,7 @@ export function PlaceSearch({
             e.preventDefault()
           }}
           className={cn(
-            "w-full bg-transparent py-1.5 text-ink outline-none placeholder:text-ink-3",
+            "w-full bg-transparent py-1.5 text-ink outline-hidden placeholder:text-ink-3",
             block ? "text-[15px]" : compact ? "w-[8.5rem] text-[12.5px]" : "w-[10.5rem] text-[13px]"
           )}
         />

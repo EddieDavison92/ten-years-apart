@@ -32,7 +32,7 @@ export function CorrelationBars({
                 aria-pressed={active}
                 className={cn(
                   "grid w-full grid-cols-[minmax(0,1fr)_minmax(0,5rem)_2.75rem] items-center gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,10rem)_2.75rem] rounded-lg px-2.5 py-1.5 text-left text-sm",
-                  active ? "bg-white shadow-sm ring-1 ring-ink/5" : "hover:bg-white/60"
+                  active ? "bg-white shadow-xs ring-1 ring-ink/5" : "hover:bg-white/60"
                 )}
               >
                 <span
@@ -45,7 +45,7 @@ export function CorrelationBars({
                   <span className="absolute inset-y-[-3px] left-1/2 w-px bg-ink/20" />
                   <span
                     className={cn(
-                      "absolute inset-y-0 rounded-sm transition-[width,background-color] duration-700 ease-[cubic-bezier(0.65,0,0.25,1)]",
+                      "absolute inset-y-0 rounded-xs transition-[width,background-color] duration-700 ease-[cubic-bezier(0.65,0,0.25,1)]",
                       active ? "bg-ink" : "bg-ink/25"
                     )}
                     style={row.r < 0 ? { right: "50%", width } : { left: "50%", width }}

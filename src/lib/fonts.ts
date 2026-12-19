@@ -4,7 +4,7 @@ import { Instrument_Sans, Spectral } from "next/font/google"
 export const fontSans = Instrument_Sans({
   subsets: ["latin"],
   axes: ["wdth"],
-  variable: "--font-sans",
+  variable: "--font-instrument-sans",
   display: "swap",
 })
 
@@ -13,6 +13,6 @@ export const fontDisplay = Spectral({
   subsets: ["latin"],
   weight: ["300", "400"],
   style: ["normal", "italic"],
-  variable: "--font-display",
+  variable: "--font-spectral",
   display: "swap",
 })
